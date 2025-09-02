@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title> Forms de Registro Videojuegos</title>
+    </head>
+    <body>
+        <h1>Formulario de Registro Torneo de Videojuegos</h1>
+        <form>
+            <table border="1">
+                <tr>
+                    <td><label for="nombre">Nombre del jugador:</label></td>
+                    <td>
+                        <input type="text" id="nombre" name="nombre" minlength="3" maxlength="15" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="correo">Correo:</label></td>
+                    <td>
+                        <input type="email" id="correo" name="correo" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="edad">Edad:</label></td>
+                    <td>
+                        <input type="number" id="edad" name="edad" min="12" max="40" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="nickname">Nickname:</label></td>
+                    <td>
+                        <input type="text" id="nickname" name="nickname" pattern="[A-Za-z0-9]+" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="categoria">Categoría:</label></td>
+                    <td>
+                        <label><input type="radio" name="categoria" value="principiante" required /> Principiante</label>
+                        <label><input type="radio" name="categoria" value="intermedio"  /> Intermedio</label>
+                        <label><input type="radio" name="categoria" value="experto"  /> Experto</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="juegosFav">Juegos favoritos:</label></td>
+                    <td>
+                        <label><input type="checkbox" name="juegosFav[]" value="minecraft"  /> Minecraft</label>
+                        <label><input type="checkbox" name="juegosFav[]" value="animal crossing"  /> Animal Crossing</label>
+                        <label><input type="checkbox" name="juegosFav[]" value="terraria"  /> Terraria</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="fechaInscripcion">Fecha de inscripción:</label></td>
+                    <td>
+                        <input type="date" id="fechaInscripcion" name="fechaInscripcion" min="2025-01-01" max="2025-12-31" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align:center">
+                        <input type="submit" value="Enviar" />
+                        <input type="reset" value="Restablecer" />
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>
